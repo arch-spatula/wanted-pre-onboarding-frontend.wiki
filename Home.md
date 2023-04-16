@@ -64,7 +64,7 @@ chore():
 
 # 브랜치 생성 컨벤션입니다.
 
-접두어 이후에 기능은 케밥케이스로 표기합니다. 예: `feat/login-logger`
+- 접두어 이후에 기능은 케밥케이스로 표기합니다. 예: `feat/login-logger`
 
 ```text
 feat/
